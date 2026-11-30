@@ -2,7 +2,7 @@
 <!-- ===================== HT DEV ===================== -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=1800&pause=1000&color=F5B942&center=true&vCenter=true&width=500&height=55&lines=Hoshyar+Tataie" alt="Hoshyar Tataie" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=32&duration=3500&pause=150000&color=F5EAD6&center=true&vCenter=true&width=500&height=60&lines=Hoshyar+Tataie" alt="Hoshyar Tataie" />
 </h1>
 
 <h3 align="center">
@@ -72,8 +72,12 @@ I'm **Hoshyar Tataie**, an aspiring Cybersecurity Specialist passionate about pr
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=HoshyarT&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F5B942&icon_color=22C55E&text_color=FFFFFF" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoshyarT&layout=compact&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=FFFFFF" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=HoshyarT&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F5EAD6&icon_color=22C55E&text_color=F5EAD6" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoshyarT&layout=compact&hide_border=true&bg_color=0D1117&title_color=F5B942&text_color=F5EAD6" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://github-readme-streak-stats-eight.vercel.app/?user=HoshyarT&theme=dark&hide_border=true&background=0D1117&stroke=22C55E&ring=F5B942&fire=F97316&currStreakNum=F5EAD6&sideNums=F5EAD6&currStreakLabel=22C55E&sideLabels=F5B942&dates=F5EAD6" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -103,3 +107,4 @@ I'm **Hoshyar Tataie**, an aspiring Cybersecurity Specialist passionate about pr
 </p>
 
 <!-- ===================== END ===================== -->
+
