@@ -1,7 +1,9 @@
 
 <!-- ===================== HT DEV ===================== -->
 
-<h1 align="center">HOSHYAR TATAIE</h1>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=1800&pause=1000&color=F5B942&center=true&vCenter=true&width=500&height=55&lines=Hoshyar+Tataie" alt="Hoshyar Tataie" />
+</h1>
 
 <h3 align="center">
   🟢 Cybersecurity <b> | </b> 🟡 Web Security <b> | </b> 🟠 Development
