@@ -1,5 +1,5 @@
 
-<!-- ===================== HT DEV ===================== -->
+<!-- ===================== HT DEV | FOREST DARK ===================== -->
 
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=32&duration=3500&pause=150000&color=F5EAD6&center=true&vCenter=true&width=500&height=60&lines=Hoshyar+Tataie" alt="Hoshyar Tataie" />
@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-22C55E?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/INTEREST-WEB_SECURITY-F5B942?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/LOCATION-IRAN-F97316?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-22C55E?style=for-the-badge&labelColor=171B18" />
+  <img src="https://img.shields.io/badge/INTEREST-WEB_SECURITY-F5B942?style=for-the-badge&labelColor=171B18" />
+  <img src="https://img.shields.io/badge/LOCATION-IRAN-F97316?style=for-the-badge&labelColor=171B18" />
 </p>
 
 ---
@@ -63,7 +63,7 @@ I'm **Hoshyar Tataie**, an aspiring Cybersecurity Specialist passionate about pr
 
 <p align="center">
   <a href="https://github.com/HoshyarT?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=171B18" />
   </a>
 </p>
 
@@ -72,12 +72,12 @@ I'm **Hoshyar Tataie**, an aspiring Cybersecurity Specialist passionate about pr
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=HoshyarT&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F5EAD6&icon_color=22C55E&text_color=F5EAD6" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoshyarT&layout=compact&hide_border=true&bg_color=0D1117&title_color=F5B942&text_color=F5EAD6" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=HoshyarT&show_icons=true&hide_border=true&bg_color=171B18&title_color=F5EAD6&icon_color=86C98A&text_color=F5EAD6" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoshyarT&layout=compact&hide_border=true&bg_color=171B18&title_color=F5B942&text_color=F5EAD6" />
 </p>
 
 <p align="center">
-  <img width="75%" src="https://github-readme-streak-stats-eight.vercel.app/?user=HoshyarT&theme=dark&hide_border=true&background=0D1117&stroke=22C55E&ring=F5B942&fire=F97316&currStreakNum=F5EAD6&sideNums=F5EAD6&currStreakLabel=22C55E&sideLabels=F5B942&dates=F5EAD6" alt="GitHub Contribution Streak" />
+  <img width="75%" src="https://github-readme-streak-stats-eight.vercel.app/?user=HoshyarT&theme=dark&hide_border=true&background=171B18&stroke=86C98A&ring=F5B942&fire=F97316&currStreakNum=F5EAD6&sideNums=F5EAD6&currStreakLabel=86C98A&sideLabels=F5B942&dates=F5EAD6" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -86,13 +86,13 @@ I'm **Hoshyar Tataie**, an aspiring Cybersecurity Specialist passionate about pr
 
 <p align="center">
   <a href="https://github.com/HoshyarT">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-171B18?style=for-the-badge&logo=github&logoColor=F5EAD6" />
   </a>
   <a href="mailto:hoshii.t84@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://hoshyar.com">
-    <img src="https://img.shields.io/badge/Website-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Website-86C98A?style=for-the-badge&logo=googlechrome&logoColor=171B18" />
   </a>
 </p>
 
@@ -107,4 +107,3 @@ I'm **Hoshyar Tataie**, an aspiring Cybersecurity Specialist passionate about pr
 </p>
 
 <!-- ===================== END ===================== -->
-
